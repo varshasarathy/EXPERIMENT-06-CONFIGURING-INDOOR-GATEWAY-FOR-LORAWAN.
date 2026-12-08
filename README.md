@@ -2,6 +2,7 @@
 
 ## Aim: 
 
+
 To  configure  Dragino LPS8 Indoor LoRaWAN gateway for things  network .
 
 ## Components required: 
@@ -120,7 +121,9 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 ## OUTPUT 
 
+<img width="1919" height="1006" alt="600936960-649203de-51a6-42f8-b88a-73b385fe180a" src="https://github.com/user-attachments/assets/cc7df23a-dab0-44fb-b66c-c0e85b09f4f7" />
 
+<img width="867" height="1156" alt="598073890-4c7a56cd-b578-47ec-8fab-3bfc77357555" src="https://github.com/user-attachments/assets/bd2bc34e-df34-4ee7-ac44-29544c6456ce" />
 
 
 ## Result: 
